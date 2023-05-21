@@ -1,2 +1,5 @@
 Installation
 ***
+* Windows
+* Linux
+* MacOS
